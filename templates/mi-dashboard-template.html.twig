@@ -1,0 +1,30 @@
+{#
+/**
+ * @file
+ * Plantilla del dashboard adaptada al diseño visual de Seven.
+ */
+#}
+<div class="layout-container mi-dashboard-container">
+  <div class="layout-content">
+    
+    {# Contenedor Grid Responsivo #}
+    <div class="dashboard-seven-grid">
+      
+      {# Columna Izquierda #}
+      <div class="dashboard-seven-col">
+        <div class="block-admin-dashboard">
+          {{ bloque_izq }}
+        </div>
+      </div>
+      
+      {# Columna Derecha #}
+      <div class="dashboard-seven-col">
+        <div class="block-admin-dashboard">
+          {{ bloque_der }}
+        </div>
+      </div>
+      
+    </div>
+    
+  </div>
+</div>

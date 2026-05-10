@@ -1,0 +1,19 @@
+mi_dashboard.admin_page:
+  path: '/admin/mi-dashboard'
+  defaults:
+    _controller: '\Drupal\mi_dashboard\Controller\DashboardController::build'
+    _title: 'Panel de Administración Especial'
+  requirements:
+    _permission: 'access mi dashboard editor'
+  options:
+    _admin_route: TRUE
+
+mi_dashboard.settings_form:
+  path: '/admin/mi-dashboard/config'
+  defaults:
+    _form: '\Drupal\mi_dashboard\Form\DashboardSettingsForm'
+    _title: 'Configurar Orden del Dashboard'
+  requirements:
+    _permission: 'administer site configuration'
+  options:
+    _admin_route: TRUE

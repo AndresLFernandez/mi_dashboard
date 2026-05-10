@@ -1,0 +1,13 @@
+# Pestaña Principal (La vista del Dashboard). Actúa como pestaña por defecto.
+mi_dashboard.admin_page_tab:
+  title: 'Vista General'
+  route_name: mi_dashboard.admin_page
+  base_route: mi_dashboard.admin_page
+  weight: 1
+
+# Pestaña Secundaria (El Formulario de Configuración).
+mi_dashboard.settings_tab:
+  title: 'Configurar Orden'
+  route_name: mi_dashboard.settings_form
+  base_route: mi_dashboard.admin_page
+  weight: 2

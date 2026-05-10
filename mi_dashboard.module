@@ -1,0 +1,15 @@
+<?php
+
+/**
+ * Implements hook_theme().
+ */
+function mi_dashboard_theme($existing, $type, $theme, $path) {
+  return [
+    'mi_dashboard_template' => [
+      'variables' => [
+        'bloque_izq' => NULL,
+        'bloque_der' => NULL,
+        ],
+    ],
+  ];
+}

@@ -1,0 +1,5 @@
+name: 'Mi Dashboard Personalizado'
+type: module
+description: 'Proporciona un dashboard de administración para un rol específico.'
+core_version_requirement: ^8.8 || ^9
+package: Custom

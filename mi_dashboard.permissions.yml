@@ -1,0 +1,4 @@
+access mi dashboard editor:
+  title: 'Acceder al Dashboard para Editores'
+  description: 'Permite a los usuarios asignados ver el panel de administración personalizado.'
+  restrict access: true

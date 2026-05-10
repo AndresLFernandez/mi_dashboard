@@ -1,0 +1,33 @@
+/* Cuadrícula adaptada a Seven */
+.dashboard-seven-grid {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 20px;
+  margin-top: 20px;
+}
+
+@media (min-width: 768px) {
+  .dashboard-seven-grid {
+    grid-template-columns: 1fr 1fr;
+  }
+}
+
+/* Estilo de Tarjeta idéntico a los bloques de Seven */
+.block-admin-dashboard {
+  background-color: #fff;
+  border: 1px solid #dbdbdb;
+  border-radius: 4px;
+  padding: 20px;
+  box-shadow: 0 1px 3px rgba(0, 0, 0, 0.05);
+}
+
+/* Forzar títulos nativos de administración dentro de tus bloques */
+.block-admin-dashboard h2, 
+.block-admin-dashboard .block-title {
+  font-size: 1.25rem;
+  color: #333333;
+  margin-top: 0;
+  margin-bottom: 15px;
+  border-bottom: 1px solid #ededed;
+  padding-bottom: 10px;
+}

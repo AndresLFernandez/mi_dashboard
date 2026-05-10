@@ -1,0 +1,15 @@
+# Ignorar archivos del sistema operativo
+.DS_Store
+Thumbs.db
+
+# Ignorar configuraciones de editores de código (IDE)
+.idea/
+.vscode/
+*.suo
+*.ntvs
+*.njsproj
+*.sln
+
+# Archivos de respaldo o temporales
+*.bak
+*~
